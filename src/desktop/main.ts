@@ -39,6 +39,7 @@ function createWindow() {
     minWidth: 720,
     minHeight: 600,
     backgroundColor: '#111318',
+    icon: applicationPath('desktop/assets/mini-scraper.png'),
     show: true,
     webPreferences: {
       preload: applicationPath('desktop', 'preload.cjs'),

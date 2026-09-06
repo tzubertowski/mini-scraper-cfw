@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="40" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28baf0"/>
+      <stop offset=".52" stop-color="#087bc2"/>
+      <stop offset="1" stop-color="#153e85"/>
+    </linearGradient>
+    <linearGradient id="folder" x1="118" y1="160" x2="390" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe58a"/>
+      <stop offset="1" stop-color="#f2b83f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="98" cy="96" r="38" fill="#fff" opacity=".13"/>
+  <circle cx="414" cy="116" r="72" fill="#fff" opacity=".08"/>
+  <path d="M94 184c0-21 17-38 38-38h91l35 38h122c21 0 38 17 38 38v135c0 21-17 38-38 38H132c-21 0-38-17-38-38V184Z" fill="#004285" opacity=".45"/>
+  <path d="M76 198c0-21 17-38 38-38h92l35 38h157c21 0 38 17 38 38v123c0 21-17 38-38 38H114c-21 0-38-17-38-38V198Z" fill="url(#folder)" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M78 226h358" stroke="#d28b28" stroke-width="10" opacity=".65"/>
+  <circle cx="328" cy="308" r="73" fill="#087bc2" stroke="#fff" stroke-width="14"/>
+  <path d="m382 362 58 58" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+  <path d="m328 266 9 27 28 9-28 9-9 28-9-28-28-9 28-9 9-27Z" fill="#fff"/>
+</svg>
